@@ -4,6 +4,8 @@ _config.yml
 AGENTS.md
 Dockerfile
 .prettierignore
+.github/workflows/axe.yml
+.github/workflows/broken-links-site.yml
 .github/workflows/deploy.yml
 .github/workflows/sync_from_template.yml
 .github/workflows/update-citations.yml
